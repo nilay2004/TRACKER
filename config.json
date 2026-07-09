@@ -1,0 +1,19 @@
+{
+  "geo": "US",
+  "timeframe": "now 7-d",
+  "daily_timeframe": "today 3-m",
+  "primary_term": "Amazon",
+  "ad_spend_group": "your_categories",
+  "timezone_note": "IST",
+  "display_timezone": "Asia/Kolkata",
+  "groups": [
+    { "name": "marketplaces", "terms": ["Amazon", "Walmart", "Temu", "eBay", "Target"] },
+    { "name": "your_categories", "terms": ["bed pillow", "comforter", "bed sheets", "mattress topper", "duvet"] }
+  ],
+  "cloudflare": {
+    "enabled": true,
+    "domain": "amazon.com",
+    "location": "US"
+  },
+  "output_dir": "/Users/nilaypandya/Library/CloudStorage/OneDrive-KHUSPALHOMETEXTILELLP"
+}

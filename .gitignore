@@ -1,0 +1,23 @@
+# Secrets — never commit
+.env
+
+# Python virtual environment (huge, machine-specific — reinstall via requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Third-party binaries (download fresh instead of versioning)
+bin/rclone
+bin/*.zip
+
+# Generated/runtime output (regenerated automatically, not source code)
+reports/
+history.db
+run.log
+cloudflare_last_response.json
+
+# macOS
+.DS_Store
+
+# rclone's own config (contains OAuth tokens)
+rclone.conf

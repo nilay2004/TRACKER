@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.homespun.amazontraffic</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/nilaypandya/amazon-traffic-tracker/.venv/bin/python</string>
+    <string>/Users/nilaypandya/amazon-traffic-tracker/tracker.py</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Minute</key><integer>5</integer></dict>
+  </array>
+  <key>StandardOutPath</key>
+  <string>/Users/nilaypandya/amazon-traffic-tracker/run.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/nilaypandya/amazon-traffic-tracker/run.log</string>
+</dict>
+</plist>
